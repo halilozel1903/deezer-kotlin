@@ -5,9 +5,9 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/deezer-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/deezer-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/deezer-kotlin"><img src="https://jitpack.io/v/halilozel1903/deezer-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
-  <img src="https://img.shields.io/badge/Media3-1.8-3DDC84?logo=android&logoColor=white" alt="Media3 1.8">
+  <img src="https://img.shields.io/badge/Media3-1.11-3DDC84?logo=android&logoColor=white" alt="Media3 1.11">
   <img src="https://img.shields.io/badge/Android%20Auto-ready-B3261E?logo=androidauto&logoColor=white" alt="Android Auto">
   <img src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white" alt="minSdk 24">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
@@ -90,13 +90,13 @@ Then the modules you need:
 ```kotlin
 dependencies {
     // The API client (pure Kotlin, JVM and Android):
-    implementation("com.github.halilozel1903.deezer-kotlin:deezer:1.0.0")
+    implementation("com.github.halilozel1903.deezer-kotlin:deezer:1.1.0")
 
     // The Android Auto media service (includes the client):
-    implementation("com.github.halilozel1903.deezer-kotlin:deezer-media:1.0.0")
+    implementation("com.github.halilozel1903.deezer-kotlin:deezer-media:1.1.0")
 
     // Optional: run the client on OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -245,9 +245,20 @@ adb shell am start -n io.github.halilozel1903.deezer.sample/.MainActivity --es s
 | `deezer-media` | Android: `DeezerMediaLibraryService`, `DeezerLibraryCallback`, `DeezerMediaItems`, `DeezerArtworkProvider`. Published as `deezer-media` |
 | `sample` | Pocket Charts, a Compose phone app with a car browse preview and screenshot scenes |
 
+## Requirements
+
+- Android with `minSdk` 24 or higher
+- `compileSdk` 37.1 or higher
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Ktor 3.6 · kotlinx.serialization · kotlinx.coroutines · Media3 1.8 (session, ExoPlayer) · Jetpack Compose (BOM 2026.09) · Material 3 · Coil 3 · JUnit · GitHub Actions with Android emulators
+Kotlin 2.5 · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Ktor 3.6 · kotlinx.serialization · kotlinx.coroutines · Media3 1.11 (session, ExoPlayer) · Jetpack Compose (BOM 2026.12) · Material 3 · Coil 3 · JUnit · GitHub Actions with Android emulators
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
