@@ -33,7 +33,7 @@ public class DeezerConfig internal constructor() {
     public var cache: DeezerCache? = MemoryCache()
 
     /** Sent with every request. */
-    public var userAgent: String = "deezer-kotlin/1.0.0 (+https://github.com/halilozel1903/deezer-kotlin)"
+    public var userAgent: String = "deezer-kotlin/1.1.0 (+https://github.com/halilozel1903/deezer-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000
